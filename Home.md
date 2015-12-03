@@ -7,7 +7,7 @@ The slide presentations for the project are as follows:
 * [Week 1 - Git, GitHub, Command Based Programming, SmartDashboard, roboRIO Accelerometer](https://docs.google.com/presentation/d/1v-FI9ukg6QEtz_b-Nqe114TAHvh_cHVAqFIDom7eouE/edit?usp=sharing)
 * [Week 2 - Camera, FTP](https://docs.google.com/presentation/d/1NEMEsvk5Cjky3KFAHSLTInsvBofEvI-VzumiFMLyZZU/edit?usp=sharing)
 * [Week 3 - roboRIO Overview, Analog Input, Absolute Encoder](https://docs.google.com/presentation/d/19aCq5p6B6xVrr8Vsk2stlnyQq9ReL-DEmWLjik4uSIU/edit?usp=sharing)
-* [Week 4 - Digital I/O, VEX Ultrasonic Range Finder](https://docs.google.com/presentation/d/1DQNBxEroTLcVfJ9WwZw1jUEi65oq2CtoA7tyFwgqtas/edit?usp=sharing)
+* [Week 4 - Refactoring, Digital I/O, VEX Ultrasonic Range Finder](https://docs.google.com/presentation/d/1DQNBxEroTLcVfJ9WwZw1jUEi65oq2CtoA7tyFwgqtas/edit?usp=sharing)
 * [Week 5 - RS-232, MaxBotix Ultrasonic Proximity Sensors](https://docs.google.com/presentation/d/1EEdaBJ6-wC1HeorOzui95H_V88DJYkYT8y6FrkHkkF4/edit?usp=sharing)
 * [Week 6 - I2C, Digital Gyroscopes, 6 DOF IMU Digital Combo Board](https://docs.google.com/presentation/d/1ASEJcFz9BGo3NBahjZYfL4ggCV1HFLbUkyZZaJPZIeg/edit?usp=sharing)
 * [Week 7 - PID Controllers, Analog Output](https://docs.google.com/presentation/d/1EoPfzT0j7r15IYG2AED401vDuxqX7zOnFcY1Pxrx_eY/edit?usp=sharing)
